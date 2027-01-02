@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Terminal: whoami → Pedro Chaves, Backend Developer · ADS @ FATEC Cruzeiro. Foco em APIs, automações e inteligência artificial."/>
+<img src="./assets/banner_v2.svg" width="100%" alt="Terminal: whoami → Pedro Chaves, Backend Developer · ADS @ FATEC Cruzeiro. Foco em APIs, automações e inteligência artificial."/>
 
 <br><br>
 
