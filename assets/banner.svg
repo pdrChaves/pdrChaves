@@ -23,9 +23,9 @@
 
   <text x="40" y="88" font-size="16" class="ln" style="animation-delay:.2s"><tspan class="p">pedro@chaves</tspan><tspan class="c">:</tspan><tspan class="d">~</tspan><tspan class="c">$ whoami</tspan></text>
   <text x="38" y="138" font-size="42" font-weight="700" class="p ln" filter="url(#glow)" style="animation-delay:.6s">Pedro Chaves</text>
-  <text x="40" y="172" font-size="17" class="c ln" style="animation-delay:.9s">Backend Developer · ADS @ FATEC Cruzeiro</text>
+  <text x="40" y="172" font-size="16" class="o ln" style="animation-delay:.9s">Cruzeiro, SP · GMT-3 · <tspan class="p">● disponível para projetos</tspan></text>
   <text x="40" y="214" font-size="16" class="ln" style="animation-delay:1.4s"><tspan class="p">pedro@chaves</tspan><tspan class="c">:</tspan><tspan class="d">~</tspan><tspan class="c">$ cat foco.txt</tspan></text>
-  <text x="40" y="240" font-size="16" class="o ln" style="animation-delay:1.8s">APIs · automações · inteligência artificial</text>
+  <text x="40" y="240" font-size="16" class="o ln" style="animation-delay:1.8s">web · APIs · automações · inteligência artificial</text>
   <text x="40" y="272" font-size="16" class="ln" style="animation-delay:2.2s"><tspan class="p">pedro@chaves</tspan><tspan class="c">:</tspan><tspan class="d">~</tspan><tspan class="c">$</tspan><tspan class="p cur" dx="10">█</tspan></text>
 
   <g>
